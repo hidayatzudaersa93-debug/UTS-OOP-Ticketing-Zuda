@@ -1,3 +1,4 @@
+// Update 1: Menambahkan dokumentasi kode
 // 1. CLASS PEMBELI
 class Pembeli(val nama: String, saldoAwal: Double) {
     // ENKAPSULASI: Saldo adalah data sensitif, tidak boleh diubah langsung (=)
